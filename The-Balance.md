@@ -6,5 +6,11 @@
 
 - An asymmetric profile generates a bigger torque either on the side turned away from the wind or on the wind of the turned side, that's why the more asymmetric it is, the heavier the balls must be.
 
- Description of Section J-J: 
+#### Description of Section J-J:####
 [I'm a relative reference to a repository file](../blob/master/Balance.PDF)
+
+The surface where the ball will take position is not a flat surface so that the ball doesn't  fall down.  For this we considered 2 features during this stage of design: 
+
+1) The corners of the profile are sharp. 
+
+2) The surface is a little bit curved. 
