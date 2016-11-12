@@ -1,4 +1,4 @@
-[I'm a relative reference to a repository file](../blob/master/Assembly-release mechanism.PNG)
+[I'm a relative reference to a repository file](../blob/master/release mechanism.PNG)
 
 
 The release mechanism is designed in a way that, each time, the balls can also be manually released . 
