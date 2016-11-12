@@ -1,3 +1,6 @@
+
+![alt text](https://raw.githubusercontent.com/saharbha/Ball-sorting-machine/master/balance%20.png "Logo Title Text 1")
+
 [I'm a relative reference to a repository file](../blob/master/Balance1.SLDPRT)
 
  - The screws function is to release the balance for the nodes at that level.
