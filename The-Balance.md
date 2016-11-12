@@ -1,5 +1,4 @@
-
-[I'm a relative reference to a repository file](../blob/master/Balance.PNG)
+![](https://github.com/saharbha/Ball-sorting-machine/blob/master/Balance.PNG)
 
 
 [I'm a relative reference to a repository file](../blob/master/Balance1.SLDPRT)
