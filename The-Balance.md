@@ -1,5 +1,5 @@
 
-[I'm a relative reference to a repository file](../blob/master/Balance.png)
+[I'm a relative reference to a repository file](../blob/master/Balance.PNG)
 
 
 [I'm a relative reference to a repository file](../blob/master/Balance1.SLDPRT)
