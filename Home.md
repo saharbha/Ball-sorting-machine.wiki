@@ -18,4 +18,8 @@ The machine is composed of 3 main parts:
 
 1. The release mechanism [I'm an inline-style link](https://github.com/saharbha/Ball-sorting-machine/wiki/Release-mechanism)
 
-2. The Balance : The placement of the balances is not relative. [I'm an inline-style link](https://github.com/saharbha/Ball-sorting-machine/wiki/The-Balance)
+2. The balance : The placement of the balances is not relative. [I'm an inline-style link](https://github.com/saharbha/Ball-sorting-machine/wiki/The-Balance)
+
+3. Container [I'm an inline-style link](https://github.com/saharbha/Ball-sorting-machine/wiki/The container)
+
+[I'm a relative reference to a repository file](../blob/master/schematic diagram.PDF)
