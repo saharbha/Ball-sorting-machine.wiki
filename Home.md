@@ -16,10 +16,9 @@ Problem 3: It is very important that the technical solutions are  simple enough 
 
 The machine is composed of 3 main parts: 
 
-1. The release mechanism [I'm an inline-style link](https://github.com/saharbha/Ball-sorting-machine/wiki/the release mechanism)
+1. The release mechanism [I'm an inline-style link](https://github.com/saharbha/Ball-sorting-machine/wiki/1.Release-mechanism)
 
-2. The balance : The placement of the balances is not relative. [I'm an inline-style link](https://github.com/saharbha/Ball-sorting-machine/wiki/The balance)
+2. The balance : The placement of the balances is not relative. [I'm an inline-style link](https://github.com/saharbha/Ball-sorting-machine/wiki/2.The-balance)
 
-3. Container [I'm an inline-style link](https://github.com/saharbha/Ball-sorting-machine/wiki/The container)
+3. Container [I'm an inline-style link](https://github.com/saharbha/Ball-sorting-machine/wiki/3.-The-container)
 
-[I'm a relative reference to a repository file](../blob/master/schematic diagram.PDF)
