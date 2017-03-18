@@ -5,7 +5,7 @@
 
 The purpose of this machine is to sort a set of balls according to their weight. The balls are placed in a release mechanism  which allows them to be released into the tubes. Once they reach the seasaw a comparison will take place which means the heavier ball will be sent into one tube and the lighter one to another. At the end the balls arrive in''huts'' and are lined up and sorted.
 
-During the desing process different problems  must be taken into consideration and solved :
+During the design process different problems  must be taken into consideration and solved :
 
 
 Problem 1: Construction of the seesaws: the heavier ball can arrive on any one of the seesaw sides, it must however leave again towards the exit of the same track. 
