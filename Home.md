@@ -1,4 +1,4 @@
-## Welcome to the Ball-sorting-machine wiki!##
+## Welcome to the Ball-sorting-machine wiki!
 
 # Ball-sorting-machine
 
